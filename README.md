@@ -194,7 +194,7 @@ If you are stuck, ask the assistant during the session, come to a troubleshootin
 The bootcamp is marked out of 20, in two parts:
 
 - A short **written test on paper** (4 of the 20 points) in the week after the bootcamp, on Tuesday 13 October during the first Machine Learning Course (on Monday the 12th, there will be no class, in contrast to what is planned in SisA). It covers the material of the bootcamp; the format is explained during the bootcamp.
-- A **practical exam** (16 of the 20 points): you get a notebook with a handful of programming tasks (functions and loops, text processing, dictionaries and frequencies, regular expressions, a `pandas` question on a small dataset) and three hours to solve them.
+- A **practical exam** (16 of the 20 points): you get a notebook with a handful of programming tasks (functions and loops, text processing, dictionaries and frequencies, regular expressions, a `pandas` question on a small dataset) and two hours to solve them.
 
 What you should know about the practical exam:
 
